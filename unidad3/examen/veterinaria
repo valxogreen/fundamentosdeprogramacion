@@ -1,0 +1,18 @@
+class mascota:
+    def __init__(self, nombre, edad, tipo):
+        self.nombre = nombre
+        self.edad = edad
+        self.tipo = tipo
+
+    def presentarse(self):
+        return f"Soy {self.nombre}, tengo {self.edad} años y soy un {self.tipo}."
+    def cumplir_años(self):
+        self.edad += 1
+
+
+#presentación de la mascota
+m1 = mascota("oreo", 3, "gato")
+m2 = mascota("nati", 5, "perro")
+m1.cumplir_años()
+print(m1.presentarse())
+print(m2.presentarse())
